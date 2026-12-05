@@ -2,7 +2,7 @@
 
 A Spring Boot demonstration of a reactive REST API on Azure SQL Database using Azure Managed Identity (MSI) with the [mssqllib](http://www.mssqllib.org) R2DBC driver.
 
-[mssqllib](http://www.mssqllib.org) is a public-domain R2DBC driver for SQL Server. It speaks TDS over JDK NIO sockets and Reactor. This project depends on [`org.mssqllib.r2dbc.mssql:r2dbc-mssql:1.0.5`](http://www.mssqllib.org). Managed Identity token acquisition is built into the driver (`IDENTITY_ENDPOINT`/`IDENTITY_HEADER` on App Service & Container Apps, or IMDS `169.254.169.254` on VMs & ACI)—there is no MSAL, Azure Identity SDK, or JDBC dependency.
+[mssqllib](http://www.mssqllib.org) is a public-domain R2DBC driver for SQL Server. It speaks TDS over JDK NIO sockets and Reactor. Managed Identity token acquisition is built into the driver (`IDENTITY_ENDPOINT`/`IDENTITY_HEADER` on App Service & Container Apps, or IMDS `169.254.169.254` on VMs & ACI)—there is no MSAL, Azure Identity SDK, or JDBC dependency.
 
 ## What the demo does
 
