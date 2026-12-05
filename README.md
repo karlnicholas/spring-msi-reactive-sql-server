@@ -12,7 +12,7 @@ The HTTP stack is WebFlux. Queries go through `DatabaseClient` from `spring-boot
 
 ## Prerequisites
 
-- Java 21
+- Java 17
 - An Azure SQL Database with a Microsoft Entra Administrator configured
 - An Azure compute host with Managed Identity enabled (Azure Container Apps, App Service, ACI, or VM) that can reach `<server>.database.windows.net:1433`
 
