@@ -86,7 +86,7 @@ curl -i -X POST https://<your-deployed-host>/demoreactive -H "Content-Type: appl
 `application.properties` configures Managed Identity directly on the R2DBC URL:
 
 ```text
-spring.r2dbc.url=r2dbc:mssql://${AZURE_SQL_HOST:localhost}:1433/${AZURE_SQL_DATABASE:demoreactive}?authentication=ActiveDirectoryManagedIdentity&trustServerCertificate=true
+spring.r2dbc.url=r2dbc:mssql://${AZURE_SQL_HOST:localhost}:1433/${AZURE_SQL_DATABASE:demoreactive}?authentication=ActiveDirectoryManagedIdentity
 ```
 
 `MsiR2dbcConfiguration` optionally sets `TdsLibOptions.MSI_CLIENT_ID` when `AZURE_MSI_CLIENT_ID` is non-blank. System-assigned Managed Identity needs no customizer or credentials at all.
